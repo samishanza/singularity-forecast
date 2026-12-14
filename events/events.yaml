@@ -63,3 +63,27 @@ events:
     reasoning: Steady accumulation of research-level results; weak evidence on its own.
     status: accepted
     added_by: initial build (2026-11-25)
+
+  - id: isp-hilbert-2026-12
+    date: 2026-12-02
+    title: Claude-authored counterexample to the invariant subspace problem on Hilbert space, with Lean proof
+    summary: >
+      Anthropic posted a paper credited to "Claude" and a Lean 4 formalization (anthropics/formal-math,
+      isp-hilbert-spaces) constructing a bounded operator on l^2 with no nontrivial closed invariant
+      subspace. Secondary reports say the Lean kernel and two external checkers accepted it. No
+      mathematician peer review yet, and reports say the Lean files do not fully cover the analytic
+      construction in the paper or the statement fidelity (left for readers to check).
+    sources:
+      - https://github.com/anthropics/formal-math
+      - https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem
+      - https://xenospectrum.com/en/claude-invariant-subspace-counterexample/
+    likelihood_ratio: {super: 1.2, exp: 1.0, sub: 0.9}
+    confidence: 0.6
+    reasoning: >
+      A long-open operator-theory problem resolved by an AI-authored paper is modestly more likely
+      under accelerating capability. Ratio kept small because it overlaps with the accepted RH and
+      quasi-RH events (same lab and period), the proof is not yet peer reviewed, and the Lean
+      formalization may not match the paper exactly. Primary source was only partly checked by the
+      scout (repo README, not the proof files or CI results).
+    status: proposed
+    added_by: event-scout (2026-12-14)
