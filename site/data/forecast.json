@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:59:58+00:00",
+ "generated_at": "2026-12-16T18:06:19+00:00",
  "as_of": "2026-12-16",
  "now": 2026.9561643835616,
  "milestones": {
@@ -8,7 +8,7 @@
    "quantiles": {
     "0.05": 2027.567731632489,
     "0.1": 2027.8010456527488,
-    "0.25": 2028.292142524796,
+    "0.25": 2028.2921425247962,
     "0.5": 2029.0323600047464,
     "0.75": 2030.0800592931998,
     "0.9": 2031.4734773433706,
@@ -68,10 +68,10 @@
     "0.05": 2027.8589487481736,
     "0.1": 2028.1259844790286,
     "0.25": 2028.676608507029,
-    "0.5": 2029.4958534337975,
+    "0.5": 2029.4958534337977,
     "0.75": 2030.6016930321798,
     "0.9": 2032.064403937958,
-    "0.95": 2033.6774794940134
+    "0.95": 2033.6774794940136
    },
    "quantile_dates": {
     "0.05": "2027-11-10",
@@ -183,7 +183,7 @@
   "asi": {
    "label": "Artificial superintelligence",
    "quantiles": {
-    "0.05": 2028.3337686314992,
+    "0.05": 2028.3337686314994,
     "0.1": 2028.7251689981035,
     "0.25": 2029.625195188901,
     "0.5": 2031.3116012480905,
@@ -1660,12 +1660,12 @@
  },
  "trend": {
   "regime_post": {
-   "super": 0.48971122124413424,
-   "exp": 0.5077056023606716,
-   "sub": 0.002583176395194194
+   "super": 0.48971122124409494,
+   "exp": 0.5077056023607107,
+   "sub": 0.002583176395194438
   },
   "g": [
-   0.9199196884796662,
+   0.9199196884796684,
    1.0,
    1.0
   ],
@@ -1679,15 +1679,15 @@
    65.8,
    92.6
   ],
-  "ess": 33655.826906776805,
-  "log_evidence": -22.96769378582392
+  "ess": 33655.82690677807,
+  "log_evidence": -22.967693785823936
  },
  "data": {
   "n_metr": 15,
   "metr_last": 2026.2630136986302,
   "eci_map": {
-   "a": -22.125500474277217,
-   "b": 0.1968278454220425,
+   "a": -22.125500474277445,
+   "b": 0.1968278454220434,
    "sigma": 0.25,
    "n": 28
   },
@@ -1696,56 +1696,56 @@
    "metr_horizons.yaml": {
     "url": "https://metr.org/assets/benchmark_results_1_1.yaml",
     "bytes": 16255,
-    "fetched": "2026-12-16T02:59:47.141364+00:00",
+    "fetched": "2026-12-16T18:06:07.195387+00:00",
     "ETag": "\"937a8bc7fd16b133612074d5e3392ba3-ssl\"",
     "Last-Modified": null
    },
    "eci_scores.csv": {
     "url": "https://epoch.ai/data/eci_scores.csv",
     "bytes": 33310,
-    "fetched": "2026-12-16T02:59:48.293013+00:00",
+    "fetched": "2026-12-16T18:06:08.466636+00:00",
     "ETag": "\"7248eb908494b486b61360b71696a5d5\"",
     "Last-Modified": null
    },
    "benchmark_data.zip": {
     "url": "https://epoch.ai/data/benchmark_data.zip",
-    "bytes": 2414691,
-    "fetched": "2026-12-16T02:59:49.455151+00:00",
-    "ETag": "\"9519ba499534e1b9c1f3c7be355a6971\"",
+    "bytes": 2415333,
+    "fetched": "2026-12-16T18:06:09.755939+00:00",
+    "ETag": "\"db2482ea805e976b2f34edf8232b23b3\"",
     "Last-Modified": null
    },
    "notable_ai_models.csv": {
     "url": "https://epoch.ai/data/notable_ai_models.csv",
     "bytes": 2300992,
-    "fetched": "2026-12-16T02:59:50.626736+00:00",
+    "fetched": "2026-12-16T18:06:11.171386+00:00",
     "ETag": "\"1c1da813ad2108f4cf9938b76319cad0\"",
     "Last-Modified": null
    },
    "ai_supercomputers.csv": {
     "url": "https://epoch.ai/data/ai_supercomputers.csv",
     "bytes": 304311,
-    "fetched": "2026-12-16T02:59:51.746587+00:00",
+    "fetched": "2026-12-16T18:06:12.376725+00:00",
     "ETag": "\"20be06bce4191da15e3d012780325922\"",
     "Last-Modified": null
    },
    "arc_evaluations.json": {
     "url": "https://arcprize.org/media/data/evaluations.json",
     "bytes": 303480,
-    "fetched": "2026-12-16T02:59:52.995457+00:00",
+    "fetched": "2026-12-16T18:06:13.550165+00:00",
     "ETag": "\"8348df79e81f291102bd36ebc05e1379\"",
     "Last-Modified": "Wed, 09 Dec 2026 20:07:30 GMT"
    },
    "arc_models.json": {
     "url": "https://arcprize.org/media/data/models.json",
     "bytes": 209649,
-    "fetched": "2026-12-16T02:59:54.187291+00:00",
+    "fetched": "2026-12-16T18:06:14.715725+00:00",
     "ETag": "\"e95e5ae459725b1b227dfb921f27d15c\"",
     "Last-Modified": "Wed, 09 Dec 2026 20:07:30 GMT"
    },
    "erdos_stats_history.csv": {
     "url": "https://raw.githubusercontent.com/teorth/erdosproblems/main/data/statistics_history.csv",
     "bytes": 222133,
-    "fetched": "2026-12-16T02:59:55.337447+00:00",
+    "fetched": "2026-12-16T18:06:15.883741+00:00",
     "ETag": "\"2f6ec648cbc905d61e200e97963df96ce8ed4cd2977c749dc8df6ffa8eeceff1\"",
     "Last-Modified": null
    }
