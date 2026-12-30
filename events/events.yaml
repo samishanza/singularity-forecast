@@ -63,3 +63,28 @@ events:
     reasoning: Steady accumulation of research-level results; weak evidence on its own.
     status: accepted
     added_by: initial build (2026-11-25)
+
+  - id: crypto-weaknesses-2026-12
+    date: 2026-12-05
+    title: Anthropic and OpenAI report that unreleased models separately found weaknesses in internet cryptography
+    summary: >
+      A joint statement says researchers at both labs, while testing unreleased models in recent months,
+      separately found weaknesses in some widely used cryptography. The labs say the weaknesses are in
+      the underlying mathematics, do not affect NIST post-quantum standards, and are not an immediate
+      public threat. Findings were reported to the US government; algorithms, severity, methods and
+      timelines are withheld. No independent technical review is possible yet.
+    sources:
+      - https://www.anthropic.com/news/joint-statement-cryptography
+      - https://openai.com/index/joint-statement-recent-advances-cryptography/
+      - https://wowt.com/2026/12/06/ai-firms-reveal-what-prompted-nsa-warning-about-cybersecurity-upgrades
+      - https://techtimes.com/articles/332300/20261207/openai-anthropic-stop-sharing-cryptography-research-over-internet-security-concerns.htm
+    likelihood_ratio: {super: 1.2, exp: 1.0, sub: 0.9}
+    confidence: 0.5
+    reasoning: >
+      Two labs independently finding new cryptanalytic weaknesses with frontier models is research-level
+      capability arriving sooner than a constant doubling time implies, but the claim is unverifiable
+      (nothing published), the severity is unknown, and it overlaps with the earlier math events and
+      with July 2026 reports of Claude Mythos Preview finding cryptographic implementation flaws.
+      Kept modest and confidence below 0.6 because the two labs' statement is a single joint disclosure.
+    status: proposed
+    added_by: event-scout (2026-12-28)
